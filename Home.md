@@ -44,7 +44,7 @@ sequenceDiagram
   scheduler->>worker: start scheduled job
   loop every 5s
     worker->>hls: request m3u8 playlist
-    hls->>worker: download m3u8 playlist
+    hls->>worker: download & parse m3u8 playlist
     worker->>storage: upload m3u8 playlist
     worker->>hls: request livestream chunk data
     hls->>worker: download livestream chunk data
