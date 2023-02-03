@@ -63,8 +63,9 @@ GET /api/v{1}/hls/
 POST /api/v{1}/hls/download
 ```
 
-## Infrastructure / Cloud
-TBD
+## Future Architecture / Infrastructure
+
+[LINK](https://github.com/yoonsio/gohls/wiki/Future-Architecture)
 
 ## Learning Resources
 
