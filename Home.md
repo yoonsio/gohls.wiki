@@ -71,6 +71,7 @@ TBD
 
 * [Go Tour](https://go.dev/tour/list)
 * [Cronjob](https://en.wikipedia.org/wiki/Cron)
+* [Chrome Developer Tool](https://developer.chrome.com/docs/devtools/)
 
 ## Misc References
 
